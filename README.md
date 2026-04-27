@@ -3,6 +3,8 @@
 ## Overview
 `MorphoL2Compounder` is a smart contract designed to automate yield compounding strategies on the Base L2 network (Chain ID: 8453). Built on top of an ERC4626 vault standard structure, it automatically harvests, swaps, and reinvests reward tokens back into the underlying asset to maximize yield generation for depositors.
 
+**Source**: This contract is utilized in Yearn V3 on the Base network. You can view the vault details here: [Yearn V3 - Base - 0xF115C134c23C7A05FBD489A8bE3116EbF54B0D9f](https://yearn.fi/v3/8453/0xF115C134c23C7A05FBD489A8bE3116EbF54B0D9f).
+
 ## Core Mechanics
 
 1. **Reward Token Harvesting & Swapping**: 
